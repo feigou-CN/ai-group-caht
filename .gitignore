@@ -1,0 +1,33 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/sessions/
+backend/nickname_cache.json
+backend/.next/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.eslintcache
+frontend/next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env
+.env.local
+.env*.local
+
+# AI / Tooling
+.claude/
+CLAUDE.md
